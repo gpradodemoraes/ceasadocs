@@ -1,6 +1,6 @@
 body { margin: 10px; background-color: #AAA; width: 80% }
 h1 { color: white; font-size: 44px; text-shadow: 0 4px 4px #000 }
-li { padding: 5px; font-family: Calibri }
+li, p { padding: 5px; font-family: Calibri }
 pre {
     background: #f4f4f4;
     border: 1px solid #ddd;
